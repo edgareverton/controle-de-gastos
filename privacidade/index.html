@@ -100,7 +100,7 @@
 <main>
 
   <h1>Política de Privacidade — Fatura Motorista</h1>
-  <p class="data">Última atualização: 27 de novembro de 2026</p>
+  <p class="data">Última atualização: 5 de dezembro de 2026</p>
 
   <h2>Resumo</h2>
   <div class="resumo">
@@ -118,8 +118,9 @@
     para lançar o gasto; o <strong>taxímetro</strong> do modo motorista, que usa a
     localização para contar os km da corrida particular; o <strong>"Vale a pena?"
     automático</strong>, que lê na tela a oferta de corrida dos apps de motorista (Uber e 99) para
-    dizer se ela compensa; e a <strong>câmera da viagem</strong>, que grava as corridas
-    como uma câmera de segurança. O texto da notificação, a sua localização, as ofertas
+    dizer se ela compensa e, com ele, o <strong>mapa das ofertas</strong>, que grava o seu
+    percurso e onde cada oferta chegou; e a <strong>câmera da viagem</strong>, que grava as corridas
+    como uma câmera de segurança. O texto da notificação, a sua localização, o percurso, as ofertas
     lidas e os vídeos <strong>ficam no celular</strong>: só o gasto lançado, os ganhos,
     km e horas que você anota, e as regras, áreas de risco e mensagens que você escreve
     vão para a sua conta.</p>
@@ -260,19 +261,24 @@
   <h2>Localização (modo motorista)</h2>
   <p>Usada só por funções do modo motorista: o <strong>taxímetro</strong>, que
   conta os km pelo GPS durante a corrida particular; o <strong>"Para onde?"</strong>
-  (abaixo); o <strong>chat dos motoristas</strong>, para sugerir a sala do seu estado,
+  (abaixo); o <strong>mapa das ofertas</strong> do "Vale a pena?" automático (abaixo); o
+  <strong>chat dos motoristas</strong>, para sugerir a sala do seu estado,
   mostrar a que distância estão os avisos e mandar o local que você escolher; e o
   <strong>"Estou em perigo"</strong>, para mandar onde você está aos seus contatos (as
   duas últimas estão explicadas abaixo). O app pede a permissão de localização na
   primeira vez que você usa uma delas. Ele <strong>não pede a permissão de localização
-  "o tempo todo"</strong>: com a tela fechada, a localização só é usada durante um pedido
-  de ajuda que você mesmo fez, com uma notificação fixa na tela, por no máximo 30
-  minutos.</p>
+  "o tempo todo"</strong>: com o app fechado, a localização só é usada em dois casos,
+  sempre com uma notificação fixa na tela: durante um pedido de ajuda que você mesmo fez,
+  por no máximo 30 minutos, e, com o "Vale a pena?" automático e o "Gravar meu percurso"
+  ligados, enquanto o app da Uber ou da 99 está em uso (notificação "Gravando seu
+  percurso"), para o mapa das ofertas.</p>
 
-  <p>Os pontos do GPS são somados <strong>no próprio celular</strong> e descartados. Do
-  taxímetro, <strong>só o ganho e os km da corrida que você lançar</strong> vão para a
-  sua conta. Nenhuma coordenada, endereço ou trajeto sai do aparelho, fora o que o
-  "Para onde?" manda ao Google Maps, explicado abaixo.</p>
+  <p>No taxímetro, os pontos do GPS são somados <strong>no próprio celular</strong> e
+  descartados: <strong>só o ganho e os km da corrida que você lançar</strong> vão para a
+  sua conta. O percurso do mapa das ofertas fica guardado <strong>só no celular</strong>.
+  Nenhuma coordenada, endereço ou trajeto vai para a sua conta ou para o servidor, fora o
+  que o "Para onde?" manda ao Google Maps e o ponto usado para achar o nome do bairro no
+  mapa das ofertas, explicados abaixo.</p>
 
   <h3>"Para onde?" (busca do destino no mapa)</h3>
   <p>Na calculadora "Vale a pena?" e no taxímetro, você pode digitar o lugar de destino
@@ -322,6 +328,27 @@
   app lê a imagem da tela na hora, só para achar esses números, e a descarta em
   seguida. Nada disso vai para a sua conta ou para a internet; você pode apagar todo o
   histórico pela tela de ofertas.</p>
+
+  <h3>Mapa das ofertas (o seu percurso)</h3>
+  <p>Com o "Vale a pena?" automático ligado, o app também grava, para o
+  <strong>mapa das ofertas</strong>, o seu <strong>percurso</strong> (um ponto da
+  localização a cada 40 metros andados, ou a cada 2 minutos parado) e o
+  <strong>lugar onde você estava</strong> quando cada oferta chegou. Com isso ele mostra o
+  replay do seu dia no mapa, os lugares onde chegam as ofertas boas e as ruins, quanto
+  tempo a oferta demora em cada lugar e o ranking dos melhores e dos piores lugares.</p>
+
+  <p>Só grava com o app da <strong>Uber ou da 99 em uso</strong>, sempre com a
+  notificação <strong>"Gravando seu percurso"</strong> na tela, e para sozinho 30 minutos
+  depois que eles ficam fechados. Vem ligado com o "Vale a pena?" automático, e você
+  desliga quando quiser em <strong>"Gravar meu percurso"</strong>, nos ajustes do
+  automático, ou no botão "Desligar" da notificação. Desligado, nada é gravado.</p>
+
+  <p>O percurso e o lugar das ofertas ficam <strong>só no celular</strong>, por 90 dias,
+  junto com o histórico de ofertas, e são apagados com ele. Não vão para a sua conta nem
+  para o servidor. Para mostrar o nome do bairro e da rua de cada lugar, o app pergunta ao
+  serviço de endereços do Android (do Google) o nome do <strong>ponto do meio de cada
+  lugar</strong> do mapa; e, para desenhar o mapa, o Google Maps recebe a região que está
+  sendo mostrada, como em qualquer app com mapa.</p>
 
   <p><strong>Regras, áreas de risco e voz:</strong> as regras do cartão, as áreas de
   risco que você digitar e o jeito do cartão ficam no celular e têm uma
@@ -484,6 +511,9 @@
     Google</a>.</li>
     <li><strong>O Google Maps</strong> recebe o destino digitado e a sua localização de
     partida quando você usa o "Para onde?", só para calcular a rota (veja acima).</li>
+    <li><strong>O serviço de endereços do Android (Google)</strong> recebe o ponto do meio
+    de cada lugar do mapa das ofertas, só para devolver o nome do bairro e da rua (veja
+    "Mapa das ofertas").</li>
     <li><strong>Os outros motoristas do chat</strong> veem o seu apelido, a cidade, as suas
     mensagens e avisos e a localização que você mandar (veja "Chat dos motoristas").</li>
     <li><strong>Os seus contatos de emergência</strong> recebem o seu SMS com o link e, por
@@ -527,12 +557,14 @@
     <li><strong>Acesso às notificações</strong>: para as compras automáticas. É dado por
     você nas configurações do Android e pode ser retirado ali a qualquer momento.</li>
     <li><code>ACCESS_FINE_LOCATION</code> e <code>ACCESS_COARSE_LOCATION</code>
-    (localização): para o taxímetro, o "Para onde?", o chat e o "Estou em perigo" do
-    modo motorista.</li>
-    <li><code>POST_NOTIFICATIONS</code>: para o lembrete de vencimento, os avisos dos eventos cadastrados no modo motorista, os avisos do chat, a notificação do pedido de ajuda e a notificação "Gravando a viagem" da câmera.</li>
+    (localização): para o taxímetro, o "Para onde?", o mapa das ofertas, o chat e o
+    "Estou em perigo" do modo motorista.</li>
+    <li><code>POST_NOTIFICATIONS</code>: para o lembrete de vencimento, os avisos dos eventos cadastrados no modo motorista, os avisos do chat, a notificação do pedido de ajuda, a notificação "Gravando seu percurso" do mapa das ofertas e a notificação "Gravando a viagem" da câmera.</li>
     <li><code>FOREGROUND_SERVICE_LOCATION</code>: para o "Estou em perigo" continuar
     mandando a sua localização aos seus contatos por até 30 minutos, mesmo com o celular no
-    bolso, sempre com a notificação fixa na tela e só depois que você pede ajuda.</li>
+    bolso, sempre com a notificação fixa na tela e só depois que você pede ajuda; e para o
+    mapa das ofertas gravar o seu percurso com o app da Uber ou da 99 na frente, sempre com
+    a notificação "Gravando seu percurso" e só com o "Gravar meu percurso" ligado.</li>
     <li><strong>Serviço de acessibilidade</strong>: para o "Vale a pena?" automático ler
     a oferta de corrida dos apps de motorista e mostrar o cartão e o botão flutuante. É
     ligado por você nas configurações de acessibilidade do Android e pode ser desligado
@@ -575,7 +607,8 @@
   <p>O resto, enquanto a sua conta existir. O que você apagar no app (gastos, receitas, cartões,
   fixos, categorias, metas, lançamentos do modo motorista, ativos e operações dos
   investimentos) sai do servidor na hora. O que fica só no celular tem prazo próprio:
-  o histórico de ofertas do "Vale a pena?" é apagado depois de 90 dias, e os vídeos da
+  o histórico de ofertas do "Vale a pena?" e o percurso do mapa das ofertas são apagados
+  depois de 90 dias, e os vídeos da
   câmera da viagem, depois dos dias que você escolher (menos os que você marcar para
   guardar); a foto do comprovante, até você apagar o gasto ou tirar a foto. Desligar o
   modo motorista ou os
@@ -589,7 +622,8 @@
   limites, metas, os dados do modo motorista, os investimentos, o código de divulgador,
   os registros de compra e o registro da conta, tudo do <strong>chat</strong> (apelido,
   mensagens, avisos, votos, denúncias, bloqueios e selo) e os <strong>pedidos de
-  ajuda</strong> que ainda estiverem no servidor, e também o histórico de ofertas, as
+  ajuda</strong> que ainda estiverem no servidor, e também o histórico de ofertas e o
+  percurso do mapa das ofertas, as
   fotos dos comprovantes e os contatos do "Estou em perigo" guardados no celular. Não dá para desfazer. Os vídeos da câmera da
   viagem e a cópia das mensagens prontas que fica no celular continuam nele até você
   apagá-los no app ou desinstalá-lo.</p>
@@ -606,7 +640,8 @@
   <p>Excluir a conta <strong>não cancela a assinatura</strong>: isso é feito na Play
   Store.</p>
 
-  <p>Desinstalar o app apaga a cópia do celular (incluindo o histórico de ofertas, os
+  <p>Desinstalar o app apaga a cópia do celular (incluindo o histórico de ofertas, o
+  percurso do mapa das ofertas, os
   vídeos da câmera que não foram salvos na galeria, as fotos dos comprovantes e
   as mensagens prontas),
   mas <strong>não apaga a conta nem os
